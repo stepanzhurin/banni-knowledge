@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "repository": "stepanzhurin/banni-knowledge",
+  "branch": "main",
+  "generated_at": "2026-12-16T07:45:54.042219+00:00",
+  "skills": [
+    {
+      "id": "matematika",
+      "name": "Математика",
+      "category": "school",
+      "description": "Арифметика, алгебра, функции, геометрия, тригонометрия, начала анализа, вероятность и статистика.",
+      "keywords": [
+        "математика",
+        "алгебра",
+        "геометрия",
+        "уравнение",
+        "дробь",
+        "функция",
+        "производная",
+        "вероятность",
+        "статистика"
+      ],
+      "file": "packages/matematika.zip",
+      "version": 1,
+      "bytes": 9188,
+      "sha256": "57bb65258e381846848161fea17e05f1723355ee6dec878b44c4550374f2dd08",
+      "files": 9
+    },
+    {
+      "id": "filosofiya",
+      "name": "Философия",
+      "category": "school",
+      "description": "Аргументация, логика, история философии, этика, познание, наука, сознание и основные философские вопросы.",
+      "keywords": [
+        "философия",
+        "этика",
+        "логика",
+        "аргумент",
+        "познание",
+        "сознание",
+        "мораль",
+        "сократ",
+        "кант"
+      ],
+      "file": "packages/filosofiya.zip",
+      "version": 1,
+      "bytes": 7322,
+      "sha256": "59bc7e5faf78538e2facf75b2b82774ef28b254547235b6bc1899e7ca0edf6b1",
+      "files": 7
+    },
+    {
+      "id": "russkiy-yazyk",
+      "name": "Русский язык",
+      "category": "school",
+      "description": "Орфография, пунктуация, морфология, синтаксис, стилистика, разбор текста и типичные ошибки русского языка.",
+      "keywords": [
+        "русский",
+        "русский язык",
+        "орфография",
+        "пунктуация",
+        "грамматика",
+        "сочинение",
+        "морфология",
+        "синтаксис"
+      ],
+      "file": "packages/russkiy-yazyk.zip",
+      "version": 1,
+      "bytes": 7190,
+      "sha256": "6cf5fb00c84a720958e8218839abeb8c0e776052cc08c71bb7da14c6bc2b8484",
+      "files": 7
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "programming",
+      "description": "Синтаксис Python, типы, коллекции, функции, классы, ошибки, async, pip и практика.",
+      "keywords": [
+        "python",
+        "питон",
+        "пайтон",
+        "py",
+        "django",
+        "flask",
+        "data science"
+      ],
+      "file": "packages/python.zip",
+      "version": 1,
+      "bytes": 3923,
+      "sha256": "92b06a4839069774ba58dbe53e0043869079266e88a876d295a8cfec7f5d3087",
+      "files": 4
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "programming",
+      "description": "JavaScript для браузера и Node.js: значения, DOM, функции, объекты, промисы, async/await и npm.",
+      "keywords": [
+        "javascript",
+        "js",
+        "node",
+        "nodejs",
+        "джаваскрипт",
+        "фронтенд",
+        "браузер"
+      ],
+      "file": "packages/javascript.zip",
+      "version": 1,
+      "bytes": 3993,
+      "sha256": "41b5e3d90aab7b39868a299bd7b0b277a0b787b29940b23e783fc83f6d19872d",
+      "files": 4
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "programming",
+      "description": "TypeScript: статические типы, интерфейсы, generics, narrowing, конфигурация и JavaScript-совместимость.",
+      "keywords": [
+        "typescript",
+        "ts",
+        "тайпскрипт",
+        "типы",
+        "javascript"
+      ],
+      "file": "packages/typescript.zip",
+      "version": 1,
+      "bytes": 3933,
+      "sha256": "bb9e8a7ea64c4b3e3300c07d71bfcbdd18f7f27c6fbebe2d23003563544102fd",
+      "files": 4
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "programming",
+      "description": "Java: классы, JVM, примитивы и ссылки, коллекции, generics, исключения, Stream API и потоки.",
+      "keywords": [
+        "java",
+        "джава",
+        "jvm",
+        "spring",
+        "android java"
+      ],
+      "file": "packages/java.zip",
+      "version": 1,
+      "bytes": 4040,
+      "sha256": "5a8d37d022778ad74c55c860fe1eddbbaf528318c533e4356ec81407e9496f02",
+      "files": 4
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "category": "programming",
+      "description": "Kotlin: null-safety, data class, функции-расширения, коллекции, корутины, Android и JVM.",
+      "keywords": [
+        "kotlin",
+        "котлин",
+        "android",
+        "андроид",
+        "jetpack compose"
+      ],
+      "file": "packages/kotlin.zip",
+      "version": 1,
+      "bytes": 3762,
+      "sha256": "3d964995e1b429da42b328e6f1d9a58cf7589311781b7af0e8d2102afce553e8",
+      "files": 4
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "category": "programming",
+      "description": "Swift: optionals, struct и class, протоколы, коллекции, обработка ошибок, async/await и SwiftUI.",
+      "keywords": [
+        "swift",
+        "свифт",
+        "ios",
+        "macos",
+        "swiftui",
+        "айфон"
+      ],
+      "file": "packages/swift.zip",
+      "version": 1,
+      "bytes": 3740,
+      "sha256": "3ae27329b21aea8d454f036225252fc19c630a9bf4822dc1b44b08bff9253654",
+      "files": 4
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "category": "programming",
+      "description": "C: память, указатели, массивы, структуры, функции, компиляция, ошибки и безопасная работа со строками.",
+      "keywords": [
+        "c",
+        "си",
+        "язык c",
+        "указатели",
+        "память",
+        "embedded"
+      ],
+      "file": "packages/c.zip",
+      "version": 1,
+      "bytes": 3809,
+      "sha256": "b720d78fdf92efc2456682115b3f6814c40bb5a20ed21433f4d8083c6276a433",
+      "files": 4
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "category": "programming",
+      "description": "Современный C++: RAII, ссылки и указатели, STL, классы, шаблоны, исключения, move semantics и потоки.",
+      "keywords": [
+        "c++",
+        "cpp",
+        "си плюс плюс",
+        "stl",
+        "cmake"
+      ],
+      "file": "packages/cpp.zip",
+      "version": 1,
+      "bytes": 3958,
+      "sha256": "34846d1af28738210ecc4e52fa1e1fd9d87a56977b7ec4309a598b7c5f1f100f",
+      "files": 4
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "category": "programming",
+      "description": "C# и .NET: классы, records, LINQ, nullable, исключения, async/await, generics и инструменты dotnet.",
+      "keywords": [
+        "c#",
+        "csharp",
+        "си шарп",
+        "dotnet",
+        ".net",
+        "asp.net"
+      ],
+      "file": "packages/csharp.zip",
+      "version": 1,
+      "bytes": 3836,
+      "sha256": "70cc20742ce783e9f0e1d8f508a99dd0315994ddec5055a20be60476e50b7628",
+      "files": 4
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "category": "programming",
+      "description": "Go: простые типы, struct, интерфейсы, срезы, map, ошибки, горутины, каналы и go tool.",
+      "keywords": [
+        "go",
+        "golang",
+        "го",
+        "голанг",
+        "goroutine",
+        "backend"
+      ],
+      "file": "packages/go.zip",
+      "version": 1,
+      "bytes": 3737,
+      "sha256": "464aaaf39017ced58d67e120e11c4ebd8f1cf325162c0e25fd3294d05e2153bf",
+      "files": 4
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "category": "programming",
+      "description": "Rust: ownership, borrowing, Result и Option, struct и enum, trait, итераторы, Cargo и безопасная параллельность.",
+      "keywords": [
+        "rust",
+        "раст",
+        "cargo",
+        "ownership",
+        "borrow"
+      ],
+      "file": "packages/rust.zip",
+      "version": 1,
+      "bytes": 4024,
+      "sha256": "3442b8f52570ae41f687e23dcd4e6f88b3e317ffef7c92e92a869bf2f1106330",
+      "files": 4
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "category": "programming",
+      "description": "Современный PHP: переменные, массивы, функции, классы, исключения, Composer, веб-запросы и безопасность.",
+      "keywords": [
+        "php",
+        "пхп",
+        "laravel",
+        "wordpress",
+        "backend"
+      ],
+      "file": "packages/php.zip",
+      "version": 1,
+      "bytes": 4049,
+      "sha256": "8ed5792a5f0787b78e98ea5430deda002f8a4b435bc33d370e49ceed27512f33",
+      "files": 4
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "category": "programming",
+      "description": "Ruby: объекты, блоки, массивы и Hash, классы, модули, исключения, Gem и Ruby on Rails.",
+      "keywords": [
+        "ruby",
+        "руби",
+        "rails",
+        "ruby on rails",
+        "gem"
+      ],
+      "file": "packages/ruby.zip",
+      "version": 1,
+      "bytes": 3633,
+      "sha256": "5e015a756432ef53d1273b14285dd6b32d422e543915c69de2275b64da518617",
+      "files": 4
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "programming",
+      "description": "SQL: SELECT, фильтры, JOIN, агрегаты, подзапросы, оконные функции, транзакции, индексы и безопасные запросы.",
+      "keywords": [
+        "sql",
+        "база данных",
+        "postgres",
+        "mysql",
+        "sqlite",
+        "select",
+        "join"
+      ],
+      "file": "packages/sql.zip",
+      "version": 1,
+      "bytes": 3901,
+      "sha256": "9e47803433a97bc17295ec37a031df6aaf512bc9201c4a1a16a8e6ebbba1e905",
+      "files": 4
+    },
+    {
+      "id": "html-css",
+      "name": "HTML и CSS",
+      "category": "programming",
+      "description": "HTML и CSS: семантика, формы, доступность, Flexbox, Grid, адаптивность, анимации и базовая безопасность.",
+      "keywords": [
+        "html",
+        "css",
+        "верстка",
+        "вёрстка",
+        "сайт",
+        "flexbox",
+        "grid"
+      ],
+      "file": "packages/html-css.zip",
+      "version": 1,
+      "bytes": 4309,
+      "sha256": "da7f48eb89d5675b22116b64e60b6d2e55103f980af948692c1a918e71fd7865",
+      "files": 4
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "category": "programming",
+      "description": "Bash и POSIX-инструменты: переменные, кавычки, коды возврата, циклы, функции, пайпы и безопасные скрипты.",
+      "keywords": [
+        "bash",
+        "shell",
+        "баш",
+        "терминал",
+        "linux",
+        "sh"
+      ],
+      "file": "packages/bash.zip",
+      "version": 1,
+      "bytes": 3817,
+      "sha256": "cbc9b8087700b2f0d8bfd3c0cf136562de2727b6ab195dcbb53910bc0967eec7",
+      "files": 4
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "category": "programming",
+      "description": "PowerShell: объекты в конвейере, переменные, функции, модули, ошибки, файлы и кроссплатформенная автоматизация.",
+      "keywords": [
+        "powershell",
+        "павершелл",
+        "windows",
+        "ps1",
+        "терминал windows"
+      ],
+      "file": "packages/powershell.zip",
+      "version": 1,
+      "bytes": 3938,
+      "sha256": "6117e9b7b0956f6b9e5ecfdab297a75df9d0a0d58883550bf10de498163d61f9",
+      "files": 4
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "category": "programming",
+      "description": "Lua: таблицы, функции, метатаблицы, модули, ошибки, корутины и встраивание в приложения и игры.",
+      "keywords": [
+        "lua",
+        "луа",
+        "roblox",
+        "love2d",
+        "игры"
+      ],
+      "file": "packages/lua.zip",
+      "version": 1,
+      "bytes": 3652,
+      "sha256": "68fdd31ddbf6b27b178d752e4c28a8c9d0230f0a902a18d2cc999a988062c02c",
+      "files": 4
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "category": "programming",
+      "description": "R: векторы, data frame, функции, пакеты, dplyr, ggplot2, NA, статистика и воспроизводимый анализ.",
+      "keywords": [
+        "r",
+        "r language",
+        "статистика",
+        "данные",
+        "ggplot",
+        "dplyr"
+      ],
+      "file": "packages/r.zip",
+      "version": 1,
+      "bytes": 3746,
+      "sha256": "914933005a01eddfc6ef67ab5cc9d2ea7795f776a04e7affcf15b550e90dff5e",
+      "files": 4
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "category": "programming",
+      "description": "Dart и Flutter: null safety, классы, коллекции, Future, async/await, Stream и создание интерфейсов.",
+      "keywords": [
+        "dart",
+        "дарт",
+        "flutter",
+        "флаттер",
+        "android",
+        "ios"
+      ],
+      "file": "packages/dart.zip",
+      "version": 1,
+      "bytes": 3795,
+      "sha256": "07df7c6611906d27fc216ce206fbb98aa4078f12cf1495040a80c62446eea38b",
+      "files": 4
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "category": "programming",
+      "description": "Scala: JVM, val и var, case class, Option и Either, коллекции, pattern matching, trait и Future.",
+      "keywords": [
+        "scala",
+        "скала",
+        "jvm",
+        "akka",
+        "spark"
+      ],
+      "file": "packages/scala.zip",
+      "version": 1,
+      "bytes": 3701,
+      "sha256": "144a6f48400a3607bbdb1b0a1db103a08547255b5d6ccae1599305100a230132",
+      "files": 4
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "category": "programming",
+      "description": "Haskell: чистые функции, алгебраические типы, Maybe и Either, списки, typeclass, ленивость и IO.",
+      "keywords": [
+        "haskell",
+        "хаскелл",
+        "функциональное программирование",
+        "monad",
+        "ghc"
+      ],
+      "file": "packages/haskell.zip",
+      "version": 1,
+      "bytes": 3792,
+      "sha256": "7ae81cc3bea31f67d15013004a39d3450870d6b5aac8a87e85775e9bc68ee938",
+      "files": 4
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "category": "programming",
+      "description": "Elixir: неизменяемые данные, pattern matching, pipe, GenServer, процессы BEAM, OTP и Phoenix.",
+      "keywords": [
+        "elixir",
+        "эликсир",
+        "phoenix",
+        "otp",
+        "beam",
+        "genserver"
+      ],
+      "file": "packages/elixir.zip",
+      "version": 1,
+      "bytes": 3827,
+      "sha256": "269164f4636e28d42a4b5ee9952c24f6c9b66d9da9cd6c9aa337558d56e8ca85",
+      "files": 4
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "category": "programming",
+      "description": "Erlang: BEAM, атомы и кортежи, pattern matching, процессы, сообщения, OTP и отказоустойчивость.",
+      "keywords": [
+        "erlang",
+        "эрланг",
+        "beam",
+        "otp",
+        "акторы"
+      ],
+      "file": "packages/erlang.zip",
+      "version": 1,
+      "bytes": 3881,
+      "sha256": "74efaf1914a92b1e47ef928b3670e37c230d6c8e70014fee3bfc0965f48b2bc9",
+      "files": 4
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "category": "programming",
+      "description": "Perl: скаляры, массивы, хеши, ссылки, регулярные выражения, функции, модули и обработка текста.",
+      "keywords": [
+        "perl",
+        "перл",
+        "регулярные выражения",
+        "cpan",
+        "текст"
+      ],
+      "file": "packages/perl.zip",
+      "version": 1,
+      "bytes": 3674,
+      "sha256": "0ff2f23977b0992e8338d05585967de749df6c54016f92a9620d1784a34b0f86",
+      "files": 4
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "category": "programming",
+      "description": "Ассемблер x86-64: регистры, память, стек, инструкции, вызовы функций, флаги, ABI и отладка.",
+      "keywords": [
+        "assembly",
+        "ассемблер",
+        "asm",
+        "x86",
+        "x86-64",
+        "nasm",
+        "регистры"
+      ],
+      "file": "packages/assembly.zip",
+      "version": 1,
+      "bytes": 4345,
+      "sha256": "f28a4bfc0e1ae8e1d0d35f721477d4001fa27dd0d5aeb59c5c29a0d84e5aedbf",
+      "files": 4
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "category": "programming",
+      "description": "Julia: множественная диспетчеризация, массивы, функции, типы, пакеты, производительность и научные вычисления.",
+      "keywords": [
+        "julia",
+        "джулия",
+        "научные вычисления",
+        "данные",
+        "массивы"
+      ],
+      "file": "packages/julia.zip",
+      "version": 1,
+      "bytes": 3818,
+      "sha256": "782574c1505e905847b9503ad770d8b1e261d2bc33ab581e07782064b8000b61",
+      "files": 4
+    }
+  ]
+}
